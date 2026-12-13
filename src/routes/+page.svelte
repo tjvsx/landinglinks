@@ -82,6 +82,7 @@
 		height: 6.25rem;
 		border-radius: 50%;
 		object-fit: cover;
+		object-position: center 42%;
 		border: 1px solid var(--line);
 		background: #fff;
 	}
